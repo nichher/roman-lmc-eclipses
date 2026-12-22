@@ -1,5 +1,7 @@
 # roman-lmc-eclipses
 
+[![DOI](https://zenodo.org/badge/1506852284.svg)](https://doi.org/10.5281/zenodo.25522371)
+
 Eclipsing-binary candidates from a first two-epoch search of Roman Space Telescope commissioning data of one field in the bar of the Large Magellanic Cloud (program 1018, F146 filter, November 2026), and how they compare with other public lists from the same data.
 
 **This is not a new catalogue and not a paper.** Most of these stars were already public. We had drafted a paper, shelved it, and are posting the list, the comparison and our mistakes in case they help. Nothing here is peer reviewed.
