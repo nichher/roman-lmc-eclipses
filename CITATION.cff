@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this list or code, please cite it, and cite the other lists and catalogues named in README.md."
+title: "roman-lmc-eclipses: eclipsing-binary candidates in Roman commissioning data of the LMC bar, with a comparison of public lists"
+type: dataset
+authors:
+  - family-names: Hernandez
+    given-names: Nicholas
+    email: nicholascraighernandez@gmail.com
+    orcid: "https://orcid.org/0009-0006-0642-0016"
+repository-code: "https://github.com/nichher/roman-lmc-eclipses"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-22"
+abstract: "440 candidates, 411 already listed as eclipsing elsewhere and 16 in no other list checked, with a comparison of public lists and a record of what went wrong. Code is MIT licensed."

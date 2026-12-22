@@ -1,0 +1,9 @@
+sample,n,dip_seen_either_window,dip_seen_both,both_ci95_low,both_ci95_high,artificial_dip_recovered_both,testable,testable_seen_both
+all random candidates,110,95,73,0.57,0.75,69,69,62
+original random 50,50,43,33,0.52,0.78,33,33,30
+F146 < 22,72,66,51,0.60,0.80,47,47,43
+F146 >= 22,38,29,22,0.42,0.73,22,22,19
+gold,75,65,49,0.54,0.75,47,47,41
+standard,35,30,24,0.52,0.82,22,22,21
+the 16 in no list,16,6,0,0.00,0.14,2,2,0
+known OGLE binaries,40,32,26,0.50,0.78,24,24,20
